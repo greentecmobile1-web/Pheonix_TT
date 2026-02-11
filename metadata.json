@@ -1,0 +1,8 @@
+{
+  "name": "Shagiya Private AI Assistant",
+  "description": "A high-performance, private-first AI assistant featuring real-time voice, search-grounded chat, and on-demand image generation.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
